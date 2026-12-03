@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>कुछ भी (Kuch Bhi - भारत) - यहाँ सब कुछ बिकता है और सब कुछ मिलता है!</title>
-    <meta name="description" content="कुछ भी (Kuch Bhi - भारत): कोई भी सामान बेचें या खरीदें। फ़ोटो अपलोड करें, एडिट करें और ₹5 UPI चैट से लाइव बात करें।">
+    <title>हमारे साथ कुछ भी खरीदो-बेचो (भारत) - बिना रजिस्ट्रेशन के सीधा खरीदो-बेचो</title>
+    <meta name="description" content="हमारे साथ कुछ भी खरीदो-बेचो (भारत): बिना रजिस्ट्रेशन या लॉगिन के सीधे सामान बेचें या खरीदें। फ़ोटो अपलोड करें, एडिट करें और ₹5 UPI चैट से लाइव बात करें।">
     <style>
         /* =========================================================
-           1. आधारभूत स्टाइल और लाइट मार्केटप्लेस रंग टोकन
+           1. आधारभूत स्टाइल और मौलिक लाइट मार्केटप्लेस रंग टोकन
            ========================================================= */
         *, *::before, *::after {
             box-sizing: border-box;
@@ -37,7 +37,7 @@
         }
 
         /* =========================================================
-           2. हेडर, खोज बार, कंट्रोल बटन और श्रेणी पट्टी
+           2. हेडर, मौलिक लोगो, खोज बार, कंट्रोल बटन और श्रेणी पट्टी
            ========================================================= */
         .site-header {
             position: sticky;
@@ -67,28 +67,30 @@
             flex-shrink: 0;
         }
 
-        .brand-bag {
-            width: 40px;
-            height: 40px;
-            border-radius: 10px;
-            background: #0d9488;
+        .brand-emblem {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #0d9488 0%, #0f766e 100%);
             color: #ffffff;
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            box-shadow: 0 2px 6px rgba(13, 148, 136, 0.25);
+            box-shadow: 0 3px 8px rgba(13, 148, 136, 0.28);
+            flex-shrink: 0;
         }
 
         .brand-name-line {
             display: flex;
+            flex-wrap: wrap;
             align-items: center;
             gap: 6px;
-            line-height: 1.1;
+            line-height: 1.15;
         }
 
         .brand-name {
             margin: 0;
-            font-size: 21px;
+            font-size: 19px;
             font-weight: 800;
             color: #0f172a;
         }
@@ -103,6 +105,16 @@
             border-radius: 999px;
         }
 
+        .brand-noreg {
+            font-size: 10px;
+            font-weight: 800;
+            color: #9a3412;
+            background: #ffedd5;
+            border: 1px solid #fdba74;
+            padding: 1px 7px;
+            border-radius: 999px;
+        }
+
         .brand-tagline {
             margin: 2px 0 0;
             font-size: 11px;
@@ -113,8 +125,8 @@
         .search-box {
             display: flex;
             align-items: center;
-            flex: 1 1 250px;
-            max-width: 430px;
+            flex: 1 1 230px;
+            max-width: 390px;
             background: #ffffff;
             border: 1.5px solid #cbd5e1;
             border-radius: 10px;
@@ -191,7 +203,7 @@
         .pill-profile {
             background: #f8fafc;
             color: #334155;
-            max-width: 165px;
+            max-width: 175px;
         }
 
         .pill-profile .name-text {
@@ -218,6 +230,16 @@
 
         .pill-admin:hover {
             background: #f3e8ff;
+        }
+
+        .pill-sync {
+            background: #ecfdf5;
+            color: #047857;
+            border-color: #6ee7b7;
+        }
+
+        .pill-sync:hover {
+            background: #d1fae5;
         }
 
         .btn-post-ad {
@@ -301,11 +323,26 @@
         }
 
         /* =========================================================
-           3. मुख्य ग्रिड और विज्ञापन कार्ड
+           3. मुख्य ग्रिड, बिना रजिस्ट्रेशन बैनर और विज्ञापन कार्ड
            ========================================================= */
         .main-wrap {
-            padding-top: 18px;
-            padding-bottom: 56px;
+            padding-top: 16px;
+            padding-bottom: 44px;
+        }
+
+        .guest-banner {
+            background: linear-gradient(90deg, #f0fdfa 0%, #fffbeb 100%);
+            border: 1px solid #99f6e4;
+            border-radius: 12px;
+            padding: 9px 14px;
+            margin-bottom: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            font-size: 12px;
+            color: #0f172a;
         }
 
         .status-bar {
@@ -578,7 +615,36 @@
         }
 
         /* =========================================================
-           4. मोडल, UPI QR कार्ड, लाइव चैट और सूची स्टाइल
+           4. मौलिक स्वामित्व और एंटी-क्लेम फ़ुटर
+           ========================================================= */
+        .site-footer {
+            background: #ffffff;
+            border-top: 1px solid #e2e8f0;
+            padding: 18px 0 26px;
+            font-size: 12px;
+            color: #475569;
+        }
+
+        .footer-inner {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+
+        .footer-title {
+            font-weight: 800;
+            color: #0f172a;
+            font-size: 13px;
+        }
+
+        .footer-note {
+            color: #64748b;
+            font-size: 11px;
+            line-height: 1.55;
+        }
+
+        /* =========================================================
+           5. मोडल, UPI QR कार्ड, लाइव चैट और सूची स्टाइल
            ========================================================= */
         .app-modal {
             display: none;
@@ -625,7 +691,7 @@
 
         .modal-head.teal { background: #0d9488; }
         .modal-head.indigo { background: #4f46e5; }
-        .modal-head.purple { background: #5f259f; }
+        .modal-head.purple { background: #5b21b6; }
         .modal-head.slate { background: #1e293b; }
 
         .modal-head h3 {
@@ -900,41 +966,47 @@
     </style>
 </head>
 <body>
-    <!-- टॉप हेडर और श्रेणी पट्टी -->
+    <!-- टॉप हेडर: मौलिक ब्रांड पहचान और बिना रजिस्ट्रेशन कंट्रोल -->
     <header class="site-header">
         <div class="container">
             <div class="header-row">
-                <div id="brand-home-btn" class="brand-wrap" role="button" tabindex="0" aria-label="कुछ भी होम">
-                    <div class="brand-bag" aria-hidden="true">
-                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
-                            <path d="M3 6h18"></path>
-                            <path d="M16 10a4 4 0 0 1-8 0"></path>
+                <div id="brand-home-btn" class="brand-wrap" role="button" tabindex="0" aria-label="हमारे साथ कुछ भी खरीदो-बेचो होम">
+                    <div class="brand-emblem" aria-hidden="true">
+                        <!-- मौलिक ज्यामितीय प्रतीक चिह्न -->
+                        <svg width="24" height="24" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polygon points="14,2 25,8.5 25,19.5 14,26 3,19.5 3,8.5"></polygon>
+                            <path d="M9 12.5h10l-3.5-3.5"></path>
+                            <path d="M19 15.5H9l3.5 3.5"></path>
                         </svg>
                     </div>
                     <div>
                         <div class="brand-name-line">
-                            <h2 class="brand-name">कुछ भी</h2>
+                            <h1 class="brand-name">हमारे साथ कुछ भी खरीदो-बेचो</h1>
                             <span class="brand-bharat">भारत</span>
+                            <span class="brand-noreg">बिना रजिस्ट्रेशन सीधा उपयोग</span>
                         </div>
-                        <p class="brand-tagline">यहाँ सब कुछ बिकता है और सब कुछ मिलता है!</p>
+                        <p class="brand-tagline">बिना अकाउंट या साइन-अप के सीधे सामान बेचें, खरीदें और ₹5 UPI चैट करें!</p>
                     </div>
                 </div>
 
                 <form id="search-form" class="search-box" role="search">
-                    <input type="text" id="search-input" class="search-input" placeholder="कार, मोबाइल, बाइक, सोफा या कुछ भी खोजें...">
+                    <input type="text" id="search-input" class="search-input" placeholder="बाइक, फ़ोन, फ़र्नीचर या कुछ भी खोजें...">
                     <button type="submit" class="search-btn">खोजें</button>
                 </form>
 
                 <div class="header-controls">
-                    <button type="button" id="profile-btn" class="pill-btn pill-profile" title="अपना नाम बदलें">
-                        <span>👤</span>
-                        <span id="profile-name-label" class="name-text">monu kumar shukla</span>
+                    <button type="button" id="profile-btn" class="pill-btn pill-profile" title="गेस्ट नाम बदलें">
+                        <span>🪪</span>
+                        <span id="profile-name-label" class="name-text">गेस्ट यूज़र (बिना लॉगिन)</span>
                     </button>
 
                     <button type="button" id="inbox-btn" class="pill-btn pill-inbox">
                         <span>💬 मेरे चैट / इनबॉक्स</span>
                         <span id="inbox-count-badge" class="badge-pill hidden">0</span>
+                    </button>
+
+                    <button type="button" id="sync-btn" class="pill-btn pill-sync" title="डेटा रीफ़्रेश व सिंक करें">
+                        <span>🔄 सिंक</span>
                     </button>
 
                     <button type="button" id="admin-btn" class="pill-btn pill-admin">
@@ -966,6 +1038,14 @@
     <!-- मुख्य विज्ञापन ग्रिड -->
     <main class="main-wrap">
         <div class="container">
+            <div class="guest-banner">
+                <div>
+                    <strong>✨ No Sign-Up Required (बिना रजिस्ट्रेशन के सीधा उपयोग):</strong>
+                    कोई फ़ॉर्म, OTP या पासवर्ड नहीं—सीधे विज्ञापन डालें, फ़ोटो अपलोड/एडिट करें और बात करें।
+                </div>
+                <span style="font-weight:700;color:#0f766e;">100% स्वतंत्र व मौलिक भारतीय मंच</span>
+            </div>
+
             <div class="status-bar">
                 <div id="listings-summary"><strong>ताज़ा विज्ञापन</strong> • 4 आइटम उपलब्ध</div>
                 <div class="sync-indicator">
@@ -979,19 +1059,30 @@
             <div id="empty-ads-box" class="empty-box hidden">
                 <div style="font-size:34px;" aria-hidden="true">📦</div>
                 <h3 style="margin:6px 0 4px;font-size:17px;font-weight:800;">कोई विज्ञापन नहीं मिला</h3>
-                <p style="margin:0 0 14px;font-size:13px;color:#64748b;">फ़िल्टर बदलें या नया विज्ञापन डालें।</p>
+                <p style="margin:0 0 14px;font-size:13px;color:#64748b;">फ़िल्टर बदलें या बिना रजिस्ट्रेशन के नया विज्ञापन डालें।</p>
                 <button type="button" id="empty-post-btn" class="btn-post-ad">📷 विज्ञापन डालो (+ बेचें)</button>
             </div>
         </div>
     </main>
 
-    <!-- मोडल 1: नया विज्ञापन डालें -->
+    <!-- मौलिक स्वामित्व और एंटी-क्लेम फ़ुटर नोटिस -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-title">© 2026 हमारे साथ कुछ भी खरीदो-बेचो (भारत) — मौलिक डिजिटल मार्केटप्लेस प्लेटफ़ॉर्म</div>
+            <div class="footer-note">
+                <strong>स्वामित्व एवं गैर-संबद्धता घोषणा (Platform Ownership &amp; Anti-Claim Notice):</strong>
+                यह वेबसाइट <em>"हमारे साथ कुछ भी खरीदो-बेचो"</em> का एक स्वतंत्र, मौलिक और स्व-निर्मित क्लासिफाइड्स मंच है। इसका किसी अन्य तृतीय-पक्ष (Third-Party) क्लासिफाइड वेबसाइट, कंपनी या ट्रेडमार्क से कोई संबंध या संबद्धता नहीं है। इस प्लेटफ़ॉर्म का नाम, ज्यामितीय चिह्न, इंटरफ़ेस संरचना और सैंपल लिस्टिंग पूर्णतः मौलिक हैं। प्लेटफ़ॉर्म पर उपयोगकर्ता बिना रजिस्ट्रेशन के स्वयं अपने विज्ञापन पोस्ट करते हैं और सीधे लेन-देन की ज़िम्मेदारी स्वयं उपयोगकर्ताओं की होती है।
+            </div>
+        </div>
+    </footer>
+
+    <!-- मोडल 1: बिना रजिस्ट्रेशन नया विज्ञापन डालें -->
     <div id="sell-modal" class="app-modal" role="dialog" aria-modal="true" aria-labelledby="sell-title">
         <div class="modal-panel wide">
             <div class="modal-head teal">
                 <div>
-                    <h3 id="sell-title">नया विज्ञापन डालें</h3>
-                    <p>केवल सामान का नाम और कीमत डालकर भी तुरंत पोस्ट करें</p>
+                    <h3 id="sell-title">नया विज्ञापन डालें (बिना रजिस्ट्रेशन)</h3>
+                    <p>बिना अकाउंट बनाए केवल सामान का नाम और कीमत डालकर भी तुरंत पोस्ट करें</p>
                 </div>
                 <button type="button" class="modal-x" data-close="sell-modal" aria-label="बंद करें">&times;</button>
             </div>
@@ -1000,7 +1091,7 @@
                 <div class="two-col">
                     <div class="field-col">
                         <label for="sell-title-input" class="field-lbl">सामान का नाम <span class="req">*</span></label>
-                        <input type="text" id="sell-title-input" required placeholder="उदाहरण: WoodConter या मोबाइल" class="input-ctrl">
+                        <input type="text" id="sell-title-input" required placeholder="उदाहरण: लकड़ी की मेज या स्मार्टफ़ोन" class="input-ctrl">
                     </div>
                     <div class="field-col">
                         <label for="sell-price-input" class="field-lbl">कीमत (₹) <span class="req">*</span></label>
@@ -1027,8 +1118,8 @@
                 </div>
 
                 <div class="field-col">
-                    <label for="sell-seller-input" class="field-lbl">विक्रेता का नाम</label>
-                    <input type="text" id="sell-seller-input" placeholder="आपका नाम" class="input-ctrl">
+                    <label for="sell-seller-input" class="field-lbl">विक्रेता का नाम (बिना रजिस्ट्रेशन सीधे लिखें)</label>
+                    <input type="text" id="sell-seller-input" placeholder="आपका नाम या गेस्ट नाम" class="input-ctrl">
                 </div>
 
                 <div class="field-col">
@@ -1149,11 +1240,11 @@
                 </div>
 
                 <div class="qr-card">
-                    <div style="font-size:12px;font-weight:800;color:#e9d5ff;letter-spacing:0.4px;">PhonePe • SCAN &amp; PAY ₹5</div>
+                    <div style="font-size:12px;font-weight:800;color:#ddd6fe;letter-spacing:0.4px;">UPI SCAN &amp; PAY • ₹5 चैट अनलॉक</div>
                     <div class="qr-grid-wrap">
                         <div class="qr-box">
-                            <img id="pay-qr-img" src="./63486.png" alt="MONU SHUKLA PhonePe QR Code">
-                            <span class="qr-caption" id="pay-qr-img-status">PhonePe QR (./63486.png)</span>
+                            <img id="pay-qr-img" src="./63486.png" alt="MONU SHUKLA UPI QR Code">
+                            <span class="qr-caption" id="pay-qr-img-status">अपलोड QR (./63486.png)</span>
                         </div>
                         <div class="qr-box">
                             <canvas id="pay-qr-canvas" width="148" height="148" aria-label="MONU SHUKLA ₹5 UPI QR कोड"></canvas>
@@ -1161,7 +1252,7 @@
                         </div>
                     </div>
                     <div id="pay-payee-name" style="margin-top:10px;font-size:13px;font-weight:800;letter-spacing:0.5px;">MONU SHUKLA</div>
-                    <div style="margin-top:3px;font-size:11px;color:#d8b4fe;font-family:monospace;">
+                    <div style="margin-top:3px;font-size:11px;color:#ddd6fe;font-family:monospace;">
                         UPI ID: <span id="pay-upi-id-text">monushukla@ybl</span>
                     </div>
                     <button type="button" id="copy-upi-id-btn" class="pill-btn" style="margin-top:7px;background:rgba(255,255,255,0.16);color:#ffffff;border-color:rgba(255,255,255,0.28);">
@@ -1173,7 +1264,7 @@
                 <form id="pay-verify-form" class="field-col" novalidate>
                     <label for="utr-code-input" class="field-lbl">₹5 भुगतान के बाद 12-अंकों का UTR / रेफ़रेंस नंबर डालें <span class="req">*</span></label>
                     <input type="text" id="utr-code-input" required inputmode="numeric" pattern="[0-9]{12}" maxlength="12" placeholder="12-अंकों का UTR नंबर" class="input-ctrl" style="font-family:monospace;font-weight:700;">
-                    <button type="submit" id="pay-verify-btn" class="btn-post-ad" style="margin-top:8px;width:100%;justify-content:center;padding:11px 16px;border-radius:11px;font-size:13px;background:linear-gradient(135deg,#5f259f 0%,#4c1d95 100%);">
+                    <button type="submit" id="pay-verify-btn" class="btn-post-ad" style="margin-top:8px;width:100%;justify-content:center;padding:11px 16px;border-radius:11px;font-size:13px;background:linear-gradient(135deg,#5b21b6 0%,#4c1d95 100%);">
                         ₹5 UTR सत्यापित करें और चैट खोलें
                     </button>
                 </form>
@@ -1199,7 +1290,7 @@
 
                 <div id="chat-lock-banner" class="alert-box alert-red hidden">
                     <div id="chat-lock-desc" style="font-weight:700;margin-bottom:8px;"></div>
-                    <button type="button" id="chat-unlock-now-btn" class="btn-post-ad" style="background:linear-gradient(135deg,#5f259f 0%,#4c1d95 100%);">
+                    <button type="button" id="chat-unlock-now-btn" class="btn-post-ad" style="background:linear-gradient(135deg,#5b21b6 0%,#4c1d95 100%);">
                         ₹5 UPI QR देखकर भुगतान करें और अनलॉक करें
                     </button>
                 </div>
@@ -1253,7 +1344,7 @@
                         <input type="password" id="admin-pin-input" inputmode="numeric" maxlength="10" required autocomplete="new-password" class="input-ctrl" style="font-family:monospace;font-weight:700;font-size:15px;letter-spacing:3px;flex:1;">
                         <button type="button" id="toggle-pin-vis-btn" class="pill-btn" aria-pressed="false">दिखाएं</button>
                     </div>
-                    <button type="submit" class="btn-post-ad" style="margin-top:8px;width:100%;justify-content:center;padding:11px 16px;border-radius:11px;background:linear-gradient(135deg,#5f259f 0%,#4c1d95 100%);">
+                    <button type="submit" class="btn-post-ad" style="margin-top:8px;width:100%;justify-content:center;padding:11px 16px;border-radius:11px;background:linear-gradient(135deg,#5b21b6 0%,#4c1d95 100%);">
                         अनलॉक करें
                     </button>
                 </form>
@@ -1282,7 +1373,7 @@
                             <input type="text" id="admin-upi-id" required placeholder="UPI ID" class="input-ctrl" style="font-family:monospace;">
                         </div>
                         <input type="text" id="admin-upi-qr" placeholder="QR इमेज पथ (जैसे ./63486.png)" class="input-ctrl" style="margin-top:6px;font-family:monospace;">
-                        <button type="submit" class="pill-btn" style="margin-top:8px;background:#5f259f;color:#ffffff;border-color:#5f259f;justify-content:center;">
+                        <button type="submit" class="pill-btn" style="margin-top:8px;background:#5b21b6;color:#ffffff;border-color:#5b21b6;justify-content:center;">
                             UPI विवरण सेव करें
                         </button>
                     </form>
@@ -1301,13 +1392,13 @@
         </div>
     </div>
 
-    <!-- मोडल 7: यूज़र प्रोफ़ाइल -->
+    <!-- मोडल 7: बिना रजिस्ट्रेशन गेस्ट पहचान -->
     <div id="profile-modal" class="app-modal" role="dialog" aria-modal="true" aria-labelledby="profile-heading">
         <div class="modal-panel">
             <div class="modal-head slate">
                 <div>
-                    <h3 id="profile-heading">यूज़र प्रोफ़ाइल</h3>
-                    <p>विज्ञापन और चैट के लिए अपना नाम सेट करें</p>
+                    <h3 id="profile-heading">गेस्ट पहचान (बिना रजिस्ट्रेशन)</h3>
+                    <p>बिना अकाउंट या लॉगिन बनाए केवल अपना डिस्प्ले नाम लिखें</p>
                 </div>
                 <button type="button" class="modal-x" data-close="profile-modal" aria-label="बंद करें">&times;</button>
             </div>
@@ -1321,7 +1412,7 @@
                     <input type="text" id="profile-city-input" placeholder="उदाहरण: रायगढ़" class="input-ctrl">
                 </div>
                 <button type="submit" class="btn-post-ad" style="width:100%;justify-content:center;padding:11px 16px;border-radius:11px;background:linear-gradient(135deg,#0d9488 0%,#0f766e 100%);">
-                    प्रोफ़ाइल सेव करें
+                    नाम सेव करें
                 </button>
             </form>
         </div>
@@ -1339,13 +1430,13 @@
                ========================================================= */
             const mem = {};
             const STORAGE_KEYS = {
-                ITEMS: 'kuchbhi_bharat_items_v1',
-                THREADS: 'kuchbhi_bharat_threads_v1',
-                MESSAGES: 'kuchbhi_bharat_msgs_v1',
-                PAYMENTS: 'kuchbhi_bharat_pays_v1',
-                PROFILE: 'kuchbhi_bharat_profile_v1',
-                PIN: 'kuchbhi_bharat_pin_v1',
-                UPI: 'kuchbhi_bharat_upi_v1'
+                ITEMS: 'hskbb_bharat_items_v1',
+                THREADS: 'hskbb_bharat_threads_v1',
+                MESSAGES: 'hskbb_bharat_msgs_v1',
+                PAYMENTS: 'hskbb_bharat_pays_v1',
+                PROFILE: 'hskbb_bharat_profile_v1',
+                PIN: 'hskbb_bharat_pin_v1',
+                UPI: 'hskbb_bharat_upi_v1'
             };
 
             // बिना किसी दृश्य संकेत के डिफ़ॉल्ट ऑथराइज्ड पिन
@@ -1410,11 +1501,11 @@
             }
 
             /* =========================================================
-               2. कार्ड आर्टवर्क व कैनवास QR जनरेटर
+               2. मौलिक कार्ड आर्टवर्क व कैनवास QR जनरेटर
                ========================================================= */
             function makeCardArtwork(title, subtitle, theme) {
-                const t = esc((title || 'कुछ भी').slice(0, 24));
-                const s = esc((subtitle || 'कुछ भी (Kuch Bhi - भारत)').slice(0, 32));
+                const t = esc((title || 'हमारे साथ कुछ भी खरीदो-बेचो').slice(0, 28));
+                const s = esc((subtitle || 'हमारे साथ कुछ भी खरीदो-बेचो (भारत)').slice(0, 36));
 
                 if (theme === 'bike') {
                     const bikeSvg = '<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400">' +
@@ -1471,7 +1562,7 @@
                     '<rect width="640" height="400" fill="url(#bg)"/>' +
                     '<circle cx="540" cy="70" r="95" fill="#ffffff" opacity="0.06"/>' +
                     '<circle cx="90" cy="340" r="110" fill="#ffffff" opacity="0.06"/>' +
-                    '<text x="320" y="184" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="34" font-weight="bold">' + t + '</text>' +
+                    '<text x="320" y="184" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="32" font-weight="bold">' + t + '</text>' +
                     '<text x="320" y="224" text-anchor="middle" fill="#ccfbf1" font-family="sans-serif" font-size="16">' + s + '</text>' +
                     '</svg>';
                 return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(defaultSvg);
@@ -1507,7 +1598,7 @@
                 putFinder(0, size - 7);
 
                 let hash = 2166136261;
-                const str = String(payloadText || 'upi://pay?pa=monushukla@ybl&pn=MONU%20SHUKLA&am=5.00&cu=INR');
+                const str = String(payloadText || 'upi://pay?pa=monushukla@ybl&pn=MONU%20SHUKLA&am=5.00&cu=INR&tn=Hamare%20Sath%20Kuch%20Bhi%20Kharido-Becho');
                 for (let i = 0; i < str.length; i++) {
                     hash ^= str.charCodeAt(i);
                     hash = Math.imul(hash, 16777619);
@@ -1542,55 +1633,56 @@
 
                 const cx = canvas.width / 2;
                 const cy = canvas.height / 2;
-                ctx.fillStyle = '#5f259f';
+                ctx.fillStyle = '#5b21b6';
                 ctx.beginPath();
                 ctx.arc(cx, cy, 16, 0, Math.PI * 2);
                 ctx.fill();
 
                 ctx.fillStyle = '#ffffff';
-                ctx.font = 'bold 14px sans-serif';
+                ctx.font = 'bold 13px sans-serif';
                 ctx.textAlign = 'center';
                 ctx.textBaseline = 'middle';
-                ctx.fillText('पे', cx, cy + 1);
+                ctx.fillText('₹5', cx, cy + 1);
             }
 
+            // पूर्णतः मौलिक व ट्रेडमार्क-मुक्त सैंपल लिस्टिंग
             const SAMPLE_ADS = [
                 {
-                    id: 'ad_woodconter_1',
-                    title: 'WoodConter',
+                    id: 'ad_woodcounter_1',
+                    title: 'लकड़ी का दुकान काउंटर (Wood Counter)',
                     price: 4500,
                     category: 'घर व फर्नीचर',
                     city: 'रायगढ़',
-                    sellerId: 'user_monu_default',
+                    sellerId: 'guest_monu_owner',
                     sellerName: 'monu kumar shukla',
-                    description: 'Wood conter argent sales',
-                    imageUrl: makeCardArtwork('WoodConter', 'Wood conter argent sales', 'default'),
+                    description: 'मजबूत प्लाईवुड और सागवान फ़िनिश दुकान काउंटर, तुरंत बिक्री के लिए उपलब्ध।',
+                    imageUrl: makeCardArtwork('लकड़ी का दुकान काउंटर', 'घर व फर्नीचर • रायगढ़', 'default'),
                     createdAt: Date.now() - 9 * 60000,
                     updatedAt: Date.now() - 9 * 60000
                 },
                 {
-                    id: 'ad_enfield_2',
-                    title: 'रॉयल एनफील्ड क्लासिक 350 (2022...)',
+                    id: 'ad_cruiserbike_2',
+                    title: '350cc क्लासिक क्रूज़र मोटरसाइकिल (2022)',
                     price: 138000,
                     category: 'वाहन (बाइक/कार)',
                     city: 'रायगढ़',
                     sellerId: 'seller_amit_02',
                     sellerName: 'अमित वर्मा',
-                    description: 'बेहतरीन कंडीशन में, केवल 14,500 किमी चली हुई। फर्स्ट ओनर, सभी कागज़ात और इंश्योरेंस पूरे हैं।',
-                    imageUrl: makeCardArtwork('रॉयल एनफील्ड क्लासिक 350', 'बाइक • रायगढ़', 'bike'),
+                    description: 'बेहतरीन कंडीशन में, केवल 14,500 किमी चली हुई। प्रथम मालिक, सभी कागज़ात और बीमा पूरे हैं।',
+                    imageUrl: makeCardArtwork('350cc क्लासिक मोटरसाइकिल', 'वाहन • रायगढ़', 'bike'),
                     createdAt: Date.now() - 2 * 3600000,
                     updatedAt: Date.now() - 2 * 3600000
                 },
                 {
-                    id: 'ad_iphone_3',
-                    title: 'iPhone 14 (128GB, मिडनाइट ब्लैक)',
+                    id: 'ad_smartphone_3',
+                    title: 'प्रो 5G स्मार्टफ़ोन (128GB, मिडनाइट ब्लैक)',
                     price: 42500,
                     category: 'मोबाइल व इलेक्ट्रॉनिक्स',
                     city: 'दिल्ली',
                     sellerId: 'seller_priya_03',
                     sellerName: 'प्रिया शर्मा',
-                    description: 'बिल्कुल नए जैसा, कोई स्क्रैच नहीं। ओरिजिनल बॉक्स, बिल और चार्जर केबल साथ में मिलेगी।',
-                    imageUrl: makeCardArtwork('iPhone 14 (128GB)', 'मोबाइल • दिल्ली', 'phone'),
+                    description: 'बिल्कुल नए जैसा, कोई खरोंच नहीं। मूल बॉक्स, रसीद और चार्जिंग केबल साथ में मिलेगी।',
+                    imageUrl: makeCardArtwork('प्रो 5G स्मार्टफ़ोन (128GB)', 'मोबाइल • दिल्ली', 'phone'),
                     createdAt: Date.now() - 5 * 3600000,
                     updatedAt: Date.now() - 5 * 3600000
                 },
@@ -1610,14 +1702,14 @@
             ];
 
             /* =========================================================
-               3. स्टेट और मोडल हैंडलर्स
+               3. स्टेट और मोडल हैंडलर्स (बिना किसी लॉगिन/रजिस्ट्रेशन के)
                ========================================================= */
             let profile = loadStore(STORAGE_KEYS.PROFILE, {
-                id: 'user_monu_default',
+                id: 'guest_monu_owner',
                 name: 'monu kumar shukla',
                 city: 'रायगढ़'
             });
-            if (!profile.id) profile.id = 'user_' + Math.random().toString(36).slice(2, 9);
+            if (!profile.id) profile.id = 'guest_' + Math.random().toString(36).slice(2, 9);
 
             let items = loadStore(STORAGE_KEYS.ITEMS, null);
             if (!Array.isArray(items) || items.length === 0) {
@@ -1735,7 +1827,7 @@
 
             function syncHeaderUI() {
                 const nameLabel = document.getElementById('profile-name-label');
-                if (nameLabel) nameLabel.textContent = profile.name || 'monu kumar shukla';
+                if (nameLabel) nameLabel.textContent = profile.name || 'गेस्ट यूज़र';
 
                 const sellerThreadCount = threads.filter(function (t) {
                     return t.sellerId === profile.id;
@@ -1884,13 +1976,25 @@
                 window.scrollTo({ top: 0, behavior: 'smooth' });
             });
 
+            document.getElementById('sync-btn').addEventListener('click', function () {
+                items = loadStore(STORAGE_KEYS.ITEMS, items);
+                threads = loadStore(STORAGE_KEYS.THREADS, threads);
+                messagesByThread = loadStore(STORAGE_KEYS.MESSAGES, messagesByThread);
+                payments = loadStore(STORAGE_KEYS.PAYMENTS, payments);
+                syncHeaderUI();
+                renderAds();
+                renderInboxList();
+                if (activeChatThreadId) renderChatMessages(activeChatThreadId);
+                toast('सभी विज्ञापन और चैट सिंक हो गए हैं!', 'ok');
+            });
+
             /* =========================================================
-               5. विज्ञापन डालें व एडिट करें
+               5. बिना रजिस्ट्रेशन विज्ञापन डालें व एडिट करें
                ========================================================= */
             function resetSellForm() {
                 document.getElementById('sell-form').reset();
                 document.getElementById('sell-city-input').value = profile.city || 'रायगढ़';
-                document.getElementById('sell-seller-input').value = profile.name || 'monu kumar shukla';
+                document.getElementById('sell-seller-input').value = profile.name || 'गेस्ट विक्रेता';
                 sellPhotoData = '';
                 document.getElementById('sell-photo-file').value = '';
                 document.getElementById('sell-photo-preview-img').src = '';
@@ -1969,7 +2073,7 @@
 
                 const category = document.getElementById('sell-cat-input').value || 'घर व फर्नीचर';
                 const city = (document.getElementById('sell-city-input').value || '').trim() || profile.city || 'रायगढ़';
-                const sellerName = (document.getElementById('sell-seller-input').value || '').trim() || profile.name || 'विक्रेता';
+                const sellerName = (document.getElementById('sell-seller-input').value || '').trim() || profile.name || 'गेस्ट विक्रेता';
                 const description = (document.getElementById('sell-desc-input').value || '').trim();
                 const now = Date.now();
 
@@ -1998,7 +2102,7 @@
 
                 closeWin('sell-modal');
                 renderAds();
-                toast('आपका विज्ञापन पोस्ट हो गया है!', 'ok');
+                toast('बिना रजिस्ट्रेशन आपका विज्ञापन पोस्ट हो गया है!', 'ok');
             });
 
             function openEditAdModal(adId) {
@@ -2037,8 +2141,8 @@
                 editPhotoData = '';
                 editPhotoCleared = true;
                 document.getElementById('edit-photo-file').value = '';
-                const t = document.getElementById('edit-title-input').value || 'कुछ भी';
-                document.getElementById('edit-photo-preview-img').src = makeCardArtwork(t, 'कुछ भी', 'default');
+                const t = document.getElementById('edit-title-input').value || 'हमारे साथ कुछ भी खरीदो-बेचो';
+                document.getElementById('edit-photo-preview-img').src = makeCardArtwork(t, 'हमारे साथ कुछ भी खरीदो-बेचो', 'default');
                 toast('फ़ोटो हटाने के लिए तैयार, बदलाव सेव करें।', 'ok');
             });
 
@@ -2086,7 +2190,7 @@
                     price: price,
                     category: document.getElementById('edit-cat-input').value || 'घर व फर्नीचर',
                     city: (document.getElementById('edit-city-input').value || '').trim() || 'रायगढ़',
-                    sellerName: (document.getElementById('edit-seller-input').value || '').trim() || prev.sellerName || 'विक्रेता',
+                    sellerName: (document.getElementById('edit-seller-input').value || '').trim() || prev.sellerName || 'गेस्ट विक्रेता',
                     description: (document.getElementById('edit-desc-input').value || '').trim(),
                     imageUrl: nextImg,
                     updatedAt: Date.now()
@@ -2114,7 +2218,7 @@
                         sellerId: item.sellerId,
                         sellerName: item.sellerName || 'विक्रेता',
                         buyerId: buyerId,
-                        buyerName: buyerName || 'खरीदार',
+                        buyerName: buyerName || 'गेस्ट खरीदार',
                         buyerUnlocked: false,
                         sellerUnlocked: false,
                         buyerUtr: '',
@@ -2154,10 +2258,10 @@
                 const qrImg = document.getElementById('pay-qr-img');
                 const qrStatus = document.getElementById('pay-qr-img-status');
                 qrImg.classList.remove('hidden');
-                qrStatus.textContent = 'PhonePe QR (' + qrPath + ')';
+                qrStatus.textContent = 'अपलोड QR (' + qrPath + ')';
                 qrImg.onload = function () {
                     qrImg.classList.remove('hidden');
-                    qrStatus.textContent = 'PhonePe QR (' + qrPath + ')';
+                    qrStatus.textContent = 'अपलोड QR (' + qrPath + ')';
                 };
                 qrImg.onerror = function () {
                     qrImg.classList.add('hidden');
@@ -2167,7 +2271,7 @@
 
                 const upiUri = 'upi://pay?pa=' + encodeURIComponent(upiId) +
                     '&pn=' + encodeURIComponent(payee) +
-                    '&am=5.00&cu=INR&tn=' + encodeURIComponent('Kuch Bhi Chat ₹5');
+                    '&am=5.00&cu=INR&tn=' + encodeURIComponent('Hamare Sath Kuch Bhi Kharido-Becho ₹5');
                 drawUpiCanvasQr(document.getElementById('pay-qr-canvas'), upiUri);
 
                 openWin('pay-modal');
@@ -2191,7 +2295,7 @@
             function onBuyerTalkClick(adId) {
                 const item = items.find(function (it) { return it.id === adId; });
                 if (!item) return;
-                const th = getOrCreateThread(item, profile.id, profile.name || 'खरीदार');
+                const th = getOrCreateThread(item, profile.id, profile.name || 'गेस्ट खरीदार');
                 if (th.buyerUnlocked && th.buyerUtr) {
                     openChatWindow(th.id, 'buyer');
                 } else {
@@ -2234,7 +2338,7 @@
                     threadId: ctx.threadId,
                     itemTitle: ctx.itemTitle,
                     role: ctx.role,
-                    userName: profile.name || 'यूज़र',
+                    userName: profile.name || 'गेस्ट यूज़र',
                     amount: CHAT_FEE,
                     utr: utr,
                     paidTo: upiConfig.payeeName || 'MONU SHUKLA',
@@ -2280,7 +2384,7 @@
 
                 document.getElementById('chat-heading').textContent = th.itemTitle + ' (' + fmtRupee(th.itemPrice) + ')';
                 document.getElementById('chat-sub').textContent = isSeller
-                    ? 'खरीदार: ' + (th.buyerName || 'खरीदार') + ' (विक्रेता)'
+                    ? 'खरीदार: ' + (th.buyerName || 'गेस्ट खरीदार') + ' (विक्रेता)'
                     : 'विक्रेता: ' + (th.sellerName || 'विक्रेता') + ' (खरीदार)';
 
                 const banner = document.getElementById('chat-status-banner');
@@ -2386,7 +2490,7 @@
             });
 
             /* =========================================================
-               8. इनबॉक्स, छिपे हुए PIN वाला एडमिन पैनल व प्रोफ़ाइल
+               8. इनबॉक्स, छिपे हुए PIN वाला एडमिन पैनल व गेस्ट पहचान
                ========================================================= */
             function resetPinInputState() {
                 const inp = document.getElementById('admin-pin-input');
@@ -2617,7 +2721,7 @@
                         return (
                             '<div class="list-item">' +
                                 '<div>' +
-                                    '<strong>' + esc(p.userName || 'यूज़र') + '</strong> (' + (p.role === 'seller' ? 'विक्रेता' : 'खरीदार') + ') — ' + esc(p.itemTitle || '') +
+                                    '<strong>' + esc(p.userName || 'गेस्ट यूज़र') + '</strong> (' + (p.role === 'seller' ? 'विक्रेता' : 'खरीदार') + ') — ' + esc(p.itemTitle || '') +
                                     '<div style="font-family:monospace;color:#475569;margin-top:2px;">UTR: ' + esc(p.utr || '') + ' • ₹' + Number(p.amount || 5) + '</div>' +
                                 '</div>' +
                                 '<span style="color:#64748b;">' + fmtClock(p.paidAt) + '</span>' +
@@ -2647,7 +2751,7 @@
                 syncHeaderUI();
                 closeWin('profile-modal');
                 renderAds();
-                toast('प्रोफ़ाइल अपडेट हो गई है!', 'ok');
+                toast('गेस्ट नाम अपडेट हो गया है!', 'ok');
             });
 
             window.addEventListener('storage', function () {
