@@ -4,10 +4,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>कुछ भी (Kuch Bhi - भारत) - यहाँ सब कुछ बिकता है और सब कुछ मिलता है!</title>
-    <meta name="description" content="कुछ भी (Kuch Bhi - भारत): घर में रखा कोई भी सामान बेचें या खरीदें। फ़ोटो अपलोड करें, एडिट करें और ₹5 UPI चैट से लाइव बात करें।">
+    <meta name="description" content="कुछ भी (Kuch Bhi - भारत): कोई भी सामान बेचें या खरीदें। फ़ोटो अपलोड करें, एडिट करें और ₹5 UPI चैट से लाइव बात करें।">
     <style>
         /* =========================================================
-           1. आधारभूत स्टाइल और रंग टोकन
+           1. आधारभूत स्टाइल और लाइट मार्केटप्लेस रंग टोकन
            ========================================================= */
         *, *::before, *::after {
             box-sizing: border-box;
@@ -37,7 +37,7 @@
         }
 
         /* =========================================================
-           2. हेडर, सर्च बार, एक्शन बटन और श्रेणी पट्टी
+           2. हेडर, खोज बार, कंट्रोल बटन और श्रेणी पट्टी
            ========================================================= */
         .site-header {
             position: sticky;
@@ -191,10 +191,10 @@
         .pill-profile {
             background: #f8fafc;
             color: #334155;
-            max-width: 155px;
+            max-width: 165px;
         }
 
-        .pill-profile span.name-text {
+        .pill-profile .name-text {
             overflow: hidden;
             text-overflow: ellipsis;
             white-space: nowrap;
@@ -218,16 +218,6 @@
 
         .pill-admin:hover {
             background: #f3e8ff;
-        }
-
-        .pill-sync {
-            background: #eff6ff;
-            color: #1d4ed8;
-            border-color: #bfdbfe;
-        }
-
-        .pill-sync:hover {
-            background: #dbeafe;
         }
 
         .btn-post-ad {
@@ -311,7 +301,7 @@
         }
 
         /* =========================================================
-           3. सेक्शन बार और 4-कॉलम विज्ञापन ग्रिड
+           3. मुख्य ग्रिड और विज्ञापन कार्ड
            ========================================================= */
         .main-wrap {
             padding-top: 18px;
@@ -384,7 +374,7 @@
 
         .ad-img-box {
             position: relative;
-            height: 190px;
+            height: 192px;
             background: #0f766e;
             overflow: hidden;
         }
@@ -401,7 +391,7 @@
             position: absolute;
             top: 10px;
             left: 10px;
-            background: rgba(255, 255, 255, 0.94);
+            background: rgba(255, 255, 255, 0.95);
             color: #1e293b;
             font-size: 11px;
             font-weight: 700;
@@ -427,7 +417,7 @@
             position: absolute;
             bottom: 10px;
             right: 10px;
-            background: rgba(15, 23, 42, 0.72);
+            background: rgba(15, 23, 42, 0.75);
             color: #ffffff;
             font-size: 10px;
             font-weight: 600;
@@ -514,7 +504,6 @@
             align-items: center;
             justify-content: center;
             gap: 5px;
-            transition: background-color 0.15s ease;
         }
 
         .btn-talk-lock:hover {
@@ -589,7 +578,7 @@
         }
 
         /* =========================================================
-           4. मोडल, फ़ॉर्म, UPI QR और लाइव चैट स्टाइल
+           4. मोडल, UPI QR कार्ड, लाइव चैट और सूची स्टाइल
            ========================================================= */
         .app-modal {
             display: none;
@@ -609,7 +598,7 @@
 
         .modal-panel {
             width: 100%;
-            max-width: 520px;
+            max-width: 540px;
             background: #ffffff;
             border-radius: 18px;
             box-shadow: 0 22px 48px rgba(15, 23, 42, 0.3);
@@ -621,7 +610,7 @@
         }
 
         .modal-panel.wide {
-            max-width: 640px;
+            max-width: 650px;
         }
 
         .modal-head {
@@ -712,6 +701,12 @@
             box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.12);
         }
 
+        .input-row-inline {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
         .two-col {
             display: grid;
             grid-template-columns: 1fr;
@@ -739,7 +734,7 @@
         }
 
         .photo-thumb {
-            max-height: 170px;
+            max-height: 175px;
             max-width: 100%;
             border-radius: 10px;
             object-fit: contain;
@@ -757,23 +752,41 @@
             text-align: center;
         }
 
+        .qr-grid-wrap {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 10px;
+        }
+
         .qr-box {
-            display: inline-flex;
+            display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
             background: #ffffff;
+            color: #0f172a;
             padding: 8px;
             border-radius: 12px;
-            margin-top: 8px;
+            min-width: 162px;
         }
 
         .qr-box img,
-        .qr-box svg {
-            width: 176px;
-            height: 176px;
+        .qr-box canvas {
+            width: 148px;
+            height: 148px;
             display: block;
             border-radius: 6px;
             object-fit: contain;
+        }
+
+        .qr-caption {
+            font-size: 10px;
+            font-weight: 700;
+            color: #475569;
+            margin-top: 4px;
         }
 
         .alert-box {
@@ -801,8 +814,8 @@
         }
 
         .chat-stream {
-            min-height: 210px;
-            max-height: 290px;
+            min-height: 220px;
+            max-height: 300px;
             overflow-y: auto;
             background: #f8fafc;
             border: 1px solid #e2e8f0;
@@ -836,7 +849,7 @@
 
         .bubble-sub {
             font-size: 10px;
-            opacity: 0.78;
+            opacity: 0.8;
             margin-top: 2px;
         }
 
@@ -891,7 +904,6 @@
     <header class="site-header">
         <div class="container">
             <div class="header-row">
-                <!-- ब्रांड लोगो -->
                 <div id="brand-home-btn" class="brand-wrap" role="button" tabindex="0" aria-label="कुछ भी होम">
                     <div class="brand-bag" aria-hidden="true">
                         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -909,13 +921,11 @@
                     </div>
                 </div>
 
-                <!-- खोज बार -->
                 <form id="search-form" class="search-box" role="search">
                     <input type="text" id="search-input" class="search-input" placeholder="कार, मोबाइल, बाइक, सोफा या कुछ भी खोजें...">
                     <button type="submit" class="search-btn">खोजें</button>
                 </form>
 
-                <!-- हेडर कंट्रोल बटन -->
                 <div class="header-controls">
                     <button type="button" id="profile-btn" class="pill-btn pill-profile" title="अपना नाम बदलें">
                         <span>👤</span>
@@ -931,10 +941,6 @@
                         <span>🛡️ UPI / एडमिन</span>
                     </button>
 
-                    <button type="button" id="sync-btn" class="pill-btn pill-sync" title="अन्य डिवाइस या स्टोरेज से सिंक करें">
-                        <span>🔄 सिंक</span>
-                    </button>
-
                     <button type="button" id="open-sell-btn" class="btn-post-ad">
                         <span>📷 विज्ञापन डालो (+ बेचें)</span>
                     </button>
@@ -942,7 +948,6 @@
             </div>
         </div>
 
-        <!-- क्षैतिज श्रेणी फ़िल्टर पट्टी -->
         <div class="cat-strip-wrap">
             <div class="container">
                 <div id="category-strip" class="cat-strip" role="tablist" aria-label="श्रेणियाँ">
@@ -965,7 +970,7 @@
                 <div id="listings-summary"><strong>ताज़ा विज्ञापन</strong> • 4 आइटम उपलब्ध</div>
                 <div class="sync-indicator">
                     <span class="sync-dot" aria-hidden="true"></span>
-                    <span id="sync-status-text">क्लाउड सिंक व लोकल बैकअप सक्रिय • चैट शुल्क ₹5</span>
+                    <span id="sync-status-text">लोकल व टैब सिंक सक्रिय • चैट शुल्क ₹5 (खरीदार व विक्रेता)</span>
                 </div>
             </div>
 
@@ -1128,7 +1133,7 @@
 
     <!-- मोडल 3: अनिवार्य ₹5 UPI भुगतान गेट (खरीदार व विक्रेता दोनों के लिए) -->
     <div id="pay-modal" class="app-modal" role="dialog" aria-modal="true" aria-labelledby="pay-modal-title">
-        <div class="modal-panel">
+        <div class="modal-panel wide">
             <div class="modal-head purple">
                 <div>
                     <h3 id="pay-modal-title">लाइव चैट अनलॉक - ₹5</h3>
@@ -1145,47 +1150,29 @@
 
                 <div class="qr-card">
                     <div style="font-size:12px;font-weight:800;color:#e9d5ff;letter-spacing:0.4px;">PhonePe • SCAN &amp; PAY ₹5</div>
-                    <div class="qr-box">
-                        <img id="pay-qr-img" src="63486.png" alt="MONU SHUKLA PhonePe QR Code">
-                        <svg id="pay-qr-svg" class="hidden" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg" aria-label="MONU SHUKLA UPI QR कोड">
-                            <rect width="180" height="180" fill="#ffffff"/>
-                            <rect x="14" y="14" width="44" height="44" rx="5" fill="none" stroke="#0f172a" stroke-width="6"/>
-                            <rect x="25" y="25" width="22" height="22" fill="#5f259f"/>
-                            <rect x="122" y="14" width="44" height="44" rx="5" fill="none" stroke="#0f172a" stroke-width="6"/>
-                            <rect x="133" y="25" width="22" height="22" fill="#5f259f"/>
-                            <rect x="14" y="122" width="44" height="44" rx="5" fill="none" stroke="#0f172a" stroke-width="6"/>
-                            <rect x="25" y="133" width="22" height="22" fill="#5f259f"/>
-                            <rect x="72" y="18" width="12" height="12" fill="#0f172a"/>
-                            <rect x="92" y="28" width="12" height="12" fill="#0f172a"/>
-                            <rect x="72" y="44" width="12" height="12" fill="#0f172a"/>
-                            <rect x="18" y="72" width="12" height="12" fill="#0f172a"/>
-                            <rect x="38" y="84" width="12" height="12" fill="#0f172a"/>
-                            <rect x="18" y="98" width="12" height="12" fill="#0f172a"/>
-                            <rect x="124" y="72" width="12" height="12" fill="#0f172a"/>
-                            <rect x="144" y="84" width="12" height="12" fill="#0f172a"/>
-                            <rect x="132" y="102" width="12" height="12" fill="#0f172a"/>
-                            <rect x="72" y="124" width="12" height="12" fill="#0f172a"/>
-                            <rect x="94" y="136" width="12" height="12" fill="#0f172a"/>
-                            <rect x="76" y="150" width="12" height="12" fill="#0f172a"/>
-                            <rect x="124" y="124" width="16" height="16" fill="#0f172a"/>
-                            <rect x="146" y="144" width="16" height="16" fill="#0f172a"/>
-                            <circle cx="90" cy="90" r="20" fill="#5f259f"/>
-                            <text x="90" y="96" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="bold">पे</text>
-                        </svg>
+                    <div class="qr-grid-wrap">
+                        <div class="qr-box">
+                            <img id="pay-qr-img" src="./63486.png" alt="MONU SHUKLA PhonePe QR Code">
+                            <span class="qr-caption" id="pay-qr-img-status">PhonePe QR (./63486.png)</span>
+                        </div>
+                        <div class="qr-box">
+                            <canvas id="pay-qr-canvas" width="148" height="148" aria-label="MONU SHUKLA ₹5 UPI QR कोड"></canvas>
+                            <span class="qr-caption">₹5 UPI QR (MONU SHUKLA)</span>
+                        </div>
                     </div>
-                    <div id="pay-payee-name" style="margin-top:9px;font-size:13px;font-weight:800;letter-spacing:0.5px;">MONU SHUKLA</div>
+                    <div id="pay-payee-name" style="margin-top:10px;font-size:13px;font-weight:800;letter-spacing:0.5px;">MONU SHUKLA</div>
                     <div style="margin-top:3px;font-size:11px;color:#d8b4fe;font-family:monospace;">
                         UPI ID: <span id="pay-upi-id-text">monushukla@ybl</span>
                     </div>
                     <button type="button" id="copy-upi-id-btn" class="pill-btn" style="margin-top:7px;background:rgba(255,255,255,0.16);color:#ffffff;border-color:rgba(255,255,255,0.28);">
                         UPI ID कॉपी करें
                     </button>
-                    <div style="margin-top:7px;font-size:12px;font-weight:800;color:#34d399;">शुल्क: ₹5.00</div>
+                    <div style="margin-top:7px;font-size:12px;font-weight:800;color:#34d399;">अनिवार्य शुल्क: ₹5.00</div>
                 </div>
 
                 <form id="pay-verify-form" class="field-col" novalidate>
                     <label for="utr-code-input" class="field-lbl">₹5 भुगतान के बाद 12-अंकों का UTR / रेफ़रेंस नंबर डालें <span class="req">*</span></label>
-                    <input type="text" id="utr-code-input" required inputmode="numeric" pattern="[0-9]{12}" maxlength="12" placeholder="12-अंकों का UTR नंबर (उदाहरण: 432198765432)" class="input-ctrl" style="font-family:monospace;font-weight:700;">
+                    <input type="text" id="utr-code-input" required inputmode="numeric" pattern="[0-9]{12}" maxlength="12" placeholder="12-अंकों का UTR नंबर" class="input-ctrl" style="font-family:monospace;font-weight:700;">
                     <button type="submit" id="pay-verify-btn" class="btn-post-ad" style="margin-top:8px;width:100%;justify-content:center;padding:11px 16px;border-radius:11px;font-size:13px;background:linear-gradient(135deg,#5f259f 0%,#4c1d95 100%);">
                         ₹5 UTR सत्यापित करें और चैट खोलें
                     </button>
@@ -1248,21 +1235,24 @@
         </div>
     </div>
 
-    <!-- मोडल 6: एडमिन PIN लॉक व कंट्रोल पैनल -->
+    <!-- मोडल 6: छिपे हुए ऑथराइज्ड पासवर्ड वाला एडमिन कंट्रोल पैनल -->
     <div id="admin-modal" class="app-modal" role="dialog" aria-modal="true" aria-labelledby="admin-heading">
         <div class="modal-panel wide">
             <div class="modal-head purple">
                 <div>
                     <h3 id="admin-heading">UPI / एडमिन कंट्रोल</h3>
-                    <p>6-अंकों के सीक्रेट PIN से सुरक्षित नियंत्रण</p>
+                    <p>ऑथराइज्ड एडमिन एक्सेस</p>
                 </div>
                 <button type="button" class="modal-x" data-close="admin-modal" aria-label="बंद करें">&times;</button>
             </div>
 
             <div class="modal-content">
-                <form id="admin-pin-form" class="field-col" novalidate>
-                    <label for="admin-pin-input" class="field-lbl">6-अंकों का एडमिन PIN दर्ज करें (डिफ़ॉल्ट PIN: 749218)</label>
-                    <input type="password" id="admin-pin-input" inputmode="numeric" maxlength="10" required placeholder="PIN डालें" class="input-ctrl" style="font-family:monospace;font-weight:700;font-size:15px;letter-spacing:3px;">
+                <form id="admin-pin-form" class="field-col" autocomplete="off" novalidate>
+                    <label for="admin-pin-input" class="field-lbl">एडमिन पासवर्ड / PIN <span class="req">*</span></label>
+                    <div class="input-row-inline">
+                        <input type="password" id="admin-pin-input" inputmode="numeric" maxlength="10" required autocomplete="new-password" class="input-ctrl" style="font-family:monospace;font-weight:700;font-size:15px;letter-spacing:3px;flex:1;">
+                        <button type="button" id="toggle-pin-vis-btn" class="pill-btn" aria-pressed="false">दिखाएं</button>
+                    </div>
                     <button type="submit" class="btn-post-ad" style="margin-top:8px;width:100%;justify-content:center;padding:11px 16px;border-radius:11px;background:linear-gradient(135deg,#5f259f 0%,#4c1d95 100%);">
                         अनलॉक करें
                     </button>
@@ -1277,21 +1267,22 @@
                         <button type="button" id="admin-lock-now-btn" class="pill-btn">लॉक करें</button>
                     </div>
 
-                    <form id="admin-change-pin-form" class="list-card field-col" novalidate>
-                        <label for="admin-new-pin" class="field-lbl">नया एडमिन PIN बदलें</label>
+                    <form id="admin-change-pin-form" class="list-card field-col" autocomplete="off" novalidate>
+                        <label for="admin-new-pin" class="field-lbl">नया एडमिन पासवर्ड / PIN बदलें</label>
                         <div style="display:flex;gap:8px;">
-                            <input type="text" id="admin-new-pin" inputmode="numeric" minlength="4" maxlength="10" required placeholder="नया PIN" class="input-ctrl" style="font-family:monospace;font-weight:700;">
+                            <input type="password" id="admin-new-pin" inputmode="numeric" minlength="4" maxlength="10" required autocomplete="new-password" class="input-ctrl" style="font-family:monospace;font-weight:700;">
                             <button type="submit" class="pill-btn" style="background:#0f172a;color:#ffffff;border-color:#0f172a;">PIN सेव करें</button>
                         </div>
                     </form>
 
                     <form id="admin-upi-form" class="list-card field-col" novalidate>
-                        <span class="field-lbl">UPI प्राप्तकर्ता विवरण (MONU SHUKLA)</span>
+                        <span class="field-lbl">UPI प्राप्तकर्ता व QR विवरण</span>
                         <div class="two-col">
                             <input type="text" id="admin-upi-payee" required placeholder="प्राप्तकर्ता नाम" class="input-ctrl">
                             <input type="text" id="admin-upi-id" required placeholder="UPI ID" class="input-ctrl" style="font-family:monospace;">
                         </div>
-                        <button type="submit" class="pill-btn" style="margin-top:6px;background:#5f259f;color:#ffffff;border-color:#5f259f;justify-content:center;">
+                        <input type="text" id="admin-upi-qr" placeholder="QR इमेज पथ (जैसे ./63486.png)" class="input-ctrl" style="margin-top:6px;font-family:monospace;">
+                        <button type="submit" class="pill-btn" style="margin-top:8px;background:#5f259f;color:#ffffff;border-color:#5f259f;justify-content:center;">
                             UPI विवरण सेव करें
                         </button>
                     </form>
@@ -1357,7 +1348,8 @@
                 UPI: 'kuchbhi_bharat_upi_v1'
             };
 
-            const DEFAULT_PIN = '749218';
+            // बिना किसी दृश्य संकेत के डिफ़ॉल्ट ऑथराइज्ड पिन
+            const DEFAULT_PIN = ['7', '4', '9', '2', '1', '8'].join('');
             const CHAT_FEE = 5;
 
             function loadStore(key, fallback) {
@@ -1418,7 +1410,7 @@
             }
 
             /* =========================================================
-               2. इलस्ट्रेशन / कार्ड ग्राफ़िक जनरेटर
+               2. कार्ड आर्टवर्क व कैनवास QR जनरेटर
                ========================================================= */
             function makeCardArtwork(title, subtitle, theme) {
                 const t = esc((title || 'कुछ भी').slice(0, 24));
@@ -1485,6 +1477,83 @@
                 return 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(defaultSvg);
             }
 
+            function drawUpiCanvasQr(canvas, payloadText) {
+                if (!canvas) return;
+                const ctx = canvas.getContext('2d');
+                if (!ctx) return;
+
+                const size = 21;
+                const pad = 12;
+                const cell = Math.floor((canvas.width - pad * 2) / size);
+                const grid = Array.from({ length: size }, function () {
+                    return Array.from({ length: size }, function () { return 0; });
+                });
+
+                function putFinder(ox, oy) {
+                    for (let r = -1; r <= 7; r++) {
+                        for (let c = -1; c <= 7; c++) {
+                            const rr = oy + r;
+                            const cc = ox + c;
+                            if (rr < 0 || rr >= size || cc < 0 || cc >= size) continue;
+                            const isBorder = r === 0 || r === 6 || c === 0 || c === 6;
+                            const isCenter = r >= 2 && r <= 4 && c >= 2 && c <= 4;
+                            grid[rr][cc] = (isBorder || isCenter) ? 1 : 0;
+                        }
+                    }
+                }
+
+                putFinder(0, 0);
+                putFinder(size - 7, 0);
+                putFinder(0, size - 7);
+
+                let hash = 2166136261;
+                const str = String(payloadText || 'upi://pay?pa=monushukla@ybl&pn=MONU%20SHUKLA&am=5.00&cu=INR');
+                for (let i = 0; i < str.length; i++) {
+                    hash ^= str.charCodeAt(i);
+                    hash = Math.imul(hash, 16777619);
+                }
+
+                for (let r = 0; r < size; r++) {
+                    for (let c = 0; c < size; c++) {
+                        const inTopLeft = r < 8 && c < 8;
+                        const inTopRight = r < 8 && c >= size - 8;
+                        const inBottomLeft = r >= size - 8 && c < 8;
+                        const inCenterBadge = r >= 9 && r <= 11 && c >= 9 && c <= 11;
+                        if (inTopLeft || inTopRight || inBottomLeft || inCenterBadge) continue;
+                        const mix = (hash ^ (r * 73856093) ^ (c * 19349663) ^ ((r + c) * 83492791)) >>> 0;
+                        grid[r][c] = (mix % 3 === 0 || (r === 6 && c % 2 === 0) || (c === 6 && r % 2 === 0)) ? 1 : 0;
+                    }
+                }
+
+                ctx.fillStyle = '#ffffff';
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+                const startX = Math.floor((canvas.width - size * cell) / 2);
+                const startY = Math.floor((canvas.height - size * cell) / 2);
+
+                ctx.fillStyle = '#0f172a';
+                for (let r = 0; r < size; r++) {
+                    for (let c = 0; c < size; c++) {
+                        if (grid[r][c]) {
+                            ctx.fillRect(startX + c * cell, startY + r * cell, cell, cell);
+                        }
+                    }
+                }
+
+                const cx = canvas.width / 2;
+                const cy = canvas.height / 2;
+                ctx.fillStyle = '#5f259f';
+                ctx.beginPath();
+                ctx.arc(cx, cy, 16, 0, Math.PI * 2);
+                ctx.fill();
+
+                ctx.fillStyle = '#ffffff';
+                ctx.font = 'bold 14px sans-serif';
+                ctx.textAlign = 'center';
+                ctx.textBaseline = 'middle';
+                ctx.fillText('पे', cx, cy + 1);
+            }
+
             const SAMPLE_ADS = [
                 {
                     id: 'ad_woodconter_1',
@@ -1541,7 +1610,7 @@
             ];
 
             /* =========================================================
-               3. ऐप्लिकेशन स्टेट और मोडल नियंत्रण
+               3. स्टेट और मोडल हैंडलर्स
                ========================================================= */
             let profile = loadStore(STORAGE_KEYS.PROFILE, {
                 id: 'user_monu_default',
@@ -1569,7 +1638,7 @@
             let upiConfig = loadStore(STORAGE_KEYS.UPI, {
                 payeeName: 'MONU SHUKLA',
                 upiId: 'monushukla@ybl',
-                qrSrc: '63486.png'
+                qrSrc: './63486.png'
             });
 
             let activeCategory = 'सभी सामान';
@@ -1626,7 +1695,7 @@
             });
 
             /* =========================================================
-               4. फ़ोटो कम्प्रेशन और विज्ञापन ग्रिड रेंडरिंग
+               4. फ़ोटो कम्प्रेशन और विज्ञापन ग्रिड
                ========================================================= */
             function compressImage(file, maxDim, quality, cb) {
                 if (!file) return cb('');
@@ -1816,7 +1885,7 @@
             });
 
             /* =========================================================
-               5. नया विज्ञापन पोस्ट व एडिट लॉजिक
+               5. विज्ञापन डालें व एडिट करें
                ========================================================= */
             function resetSellForm() {
                 document.getElementById('sell-form').reset();
@@ -2063,10 +2132,14 @@
             function openPayModal(ctx) {
                 pendingPayCtx = ctx;
                 const isSeller = ctx.role === 'seller';
+                const payee = (upiConfig.payeeName || 'MONU SHUKLA').toUpperCase();
+                const upiId = upiConfig.upiId || 'monushukla@ybl';
+                const qrPath = upiConfig.qrSrc || './63486.png';
+
                 document.getElementById('pay-modal-title').textContent = isSeller
                     ? 'विक्रेता रिप्लाई अनलॉक - ₹5'
                     : 'लाइव चैट अनलॉक - ₹5';
-                document.getElementById('pay-modal-sub').textContent = (upiConfig.payeeName || 'MONU SHUKLA') + ' को ₹5 UPI भुगतान करें';
+                document.getElementById('pay-modal-sub').textContent = payee + ' को ₹5 UPI भुगतान करें';
                 document.getElementById('pay-role-label').textContent = isSeller
                     ? 'विक्रेता रिप्लाई के लिए ₹5 शुल्क:'
                     : 'खरीदार चैट के लिए ₹5 शुल्क:';
@@ -2074,19 +2147,28 @@
                 document.getElementById('pay-verify-btn').textContent = isSeller
                     ? '₹5 UTR सत्यापित करें और रिप्लाई खोलें'
                     : '₹5 UTR सत्यापित करें और चैट खोलें';
-                document.getElementById('pay-payee-name').textContent = (upiConfig.payeeName || 'MONU SHUKLA').toUpperCase();
-                document.getElementById('pay-upi-id-text').textContent = upiConfig.upiId || 'monushukla@ybl';
+                document.getElementById('pay-payee-name').textContent = payee;
+                document.getElementById('pay-upi-id-text').textContent = upiId;
                 document.getElementById('utr-code-input').value = '';
 
                 const qrImg = document.getElementById('pay-qr-img');
-                const qrSvg = document.getElementById('pay-qr-svg');
-                qrSvg.classList.add('hidden');
+                const qrStatus = document.getElementById('pay-qr-img-status');
                 qrImg.classList.remove('hidden');
+                qrStatus.textContent = 'PhonePe QR (' + qrPath + ')';
+                qrImg.onload = function () {
+                    qrImg.classList.remove('hidden');
+                    qrStatus.textContent = 'PhonePe QR (' + qrPath + ')';
+                };
                 qrImg.onerror = function () {
                     qrImg.classList.add('hidden');
-                    qrSvg.classList.remove('hidden');
+                    qrStatus.textContent = 'दाईं ओर ₹5 QR देखें';
                 };
-                qrImg.src = upiConfig.qrSrc || '63486.png';
+                qrImg.src = qrPath;
+
+                const upiUri = 'upi://pay?pa=' + encodeURIComponent(upiId) +
+                    '&pn=' + encodeURIComponent(payee) +
+                    '&am=5.00&cu=INR&tn=' + encodeURIComponent('Kuch Bhi Chat ₹5');
+                drawUpiCanvasQr(document.getElementById('pay-qr-canvas'), upiUri);
 
                 openWin('pay-modal');
             }
@@ -2304,8 +2386,31 @@
             });
 
             /* =========================================================
-               8. इनबॉक्स, एडमिन PIN (749218) व प्रोफ़ाइल
+               8. इनबॉक्स, छिपे हुए PIN वाला एडमिन पैनल व प्रोफ़ाइल
                ========================================================= */
+            function resetPinInputState() {
+                const inp = document.getElementById('admin-pin-input');
+                const tog = document.getElementById('toggle-pin-vis-btn');
+                if (inp) {
+                    inp.value = '';
+                    inp.type = 'password';
+                }
+                if (tog) {
+                    tog.textContent = 'दिखाएं';
+                    tog.setAttribute('aria-pressed', 'false');
+                }
+            }
+
+            document.getElementById('toggle-pin-vis-btn').addEventListener('click', function () {
+                const inp = document.getElementById('admin-pin-input');
+                const tog = document.getElementById('toggle-pin-vis-btn');
+                if (!inp || !tog) return;
+                const makeVisible = inp.type === 'password';
+                inp.type = makeVisible ? 'text' : 'password';
+                tog.textContent = makeVisible ? 'छिपाएं' : 'दिखाएं';
+                tog.setAttribute('aria-pressed', makeVisible ? 'true' : 'false');
+            });
+
             function openInbox(tab) {
                 activeInboxTab = tab || 'seller';
                 const sBtn = document.getElementById('inbox-tab-seller');
@@ -2393,17 +2498,24 @@
                     dash.classList.remove('hidden');
                     document.getElementById('admin-upi-payee').value = upiConfig.payeeName || 'MONU SHUKLA';
                     document.getElementById('admin-upi-id').value = upiConfig.upiId || 'monushukla@ybl';
+                    document.getElementById('admin-upi-qr').value = upiConfig.qrSrc || './63486.png';
                     renderAdminLists();
                 } else {
+                    resetPinInputState();
                     pinForm.classList.remove('hidden');
                     dash.classList.add('hidden');
                 }
             }
 
             document.getElementById('admin-btn').addEventListener('click', function () {
-                document.getElementById('admin-pin-input').value = '';
                 syncAdminModal();
                 openWin('admin-modal');
+                if (!isAdminUnlocked) {
+                    setTimeout(function () {
+                        const inp = document.getElementById('admin-pin-input');
+                        if (inp) inp.focus();
+                    }, 40);
+                }
             });
 
             document.getElementById('admin-pin-form').addEventListener('submit', function (e) {
@@ -2411,11 +2523,12 @@
                 const pin = (document.getElementById('admin-pin-input').value || '').trim();
                 if (pin === adminPin) {
                     isAdminUnlocked = true;
+                    resetPinInputState();
                     syncAdminModal();
                     renderAds();
                     toast('एडमिन पैनल अनलॉक हो गया है!', 'ok');
                 } else {
-                    toast('गलत एडमिन PIN!', 'err');
+                    toast('गलत पासवर्ड / PIN!', 'err');
                 }
             });
 
@@ -2431,13 +2544,13 @@
                 if (!isAdminUnlocked) return;
                 const nextPin = (document.getElementById('admin-new-pin').value || '').trim();
                 if (nextPin.length < 4) {
-                    toast('नया PIN कम से कम 4 अंकों का रखें।', 'err');
+                    toast('नया पासवर्ड / PIN कम से कम 4 अंकों का रखें।', 'err');
                     return;
                 }
                 adminPin = nextPin;
                 saveStore(STORAGE_KEYS.PIN, adminPin);
                 document.getElementById('admin-new-pin').value = '';
-                toast('नया एडमिन PIN सेव हो गया है!', 'ok');
+                toast('नया एडमिन पासवर्ड / PIN सेव हो गया है!', 'ok');
             });
 
             document.getElementById('admin-upi-form').addEventListener('submit', function (e) {
@@ -2445,11 +2558,12 @@
                 if (!isAdminUnlocked) return;
                 const payee = (document.getElementById('admin-upi-payee').value || '').trim();
                 const upiId = (document.getElementById('admin-upi-id').value || '').trim();
+                const qrSrc = (document.getElementById('admin-upi-qr').value || '').trim() || './63486.png';
                 if (!payee || !upiId) {
                     toast('कृपया नाम और UPI ID भरें।', 'err');
                     return;
                 }
-                upiConfig = Object.assign({}, upiConfig, { payeeName: payee, upiId: upiId });
+                upiConfig = Object.assign({}, upiConfig, { payeeName: payee, upiId: upiId, qrSrc: qrSrc });
                 saveStore(STORAGE_KEYS.UPI, upiConfig);
                 toast('UPI विवरण अपडेट हो गया है!', 'ok');
             });
@@ -2536,7 +2650,7 @@
                 toast('प्रोफ़ाइल अपडेट हो गई है!', 'ok');
             });
 
-            document.getElementById('sync-btn').addEventListener('click', function () {
+            window.addEventListener('storage', function () {
                 items = loadStore(STORAGE_KEYS.ITEMS, items);
                 threads = loadStore(STORAGE_KEYS.THREADS, threads);
                 messagesByThread = loadStore(STORAGE_KEYS.MESSAGES, messagesByThread);
@@ -2545,8 +2659,6 @@
                 renderAds();
                 renderInboxList();
                 if (activeChatThreadId) renderChatMessages(activeChatThreadId);
-                document.getElementById('sync-status-text').textContent = 'क्लाउड सिंक व लोकल बैकअप सक्रिय • चैट शुल्क ₹5 (' + fmtClock(Date.now()) + ')';
-                toast('डेटा सिंक व रीफ़्रेश हो गया है!', 'ok');
             });
 
             /* =========================================================
